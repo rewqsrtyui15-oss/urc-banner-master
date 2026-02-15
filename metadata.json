@@ -1,0 +1,7 @@
+{
+  "name": "URC Banner Master",
+  "description": "Create and edit professional United Rugby Championship Facebook banners using AI. Generate from scratch or edit existing images with simple text commands.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
